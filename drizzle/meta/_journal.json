@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1797962122000,
+      "tag": "0000_handy_war_machine",
+      "breakpoints": true
+    }
+  ]
+}
